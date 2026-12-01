@@ -3,6 +3,7 @@
 - 🌱 I’m currently learning solid state physics and computer science
 - 💞️ I’m looking to collaborate on anything interesting and heuristic, projects on games, finance, or scientific computation.
 - 📫 How to reach me: qianru722@gamil.com  phone: +41 765090314
+- How time flies and things have changed. That was 6 years ago...
 
 <!---
 Abby722/Abby722 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
